@@ -1,0 +1,56 @@
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.exe
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.deps.json
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.runtimeconfig.json
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.dll
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.pdb
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.GeneratedMSBuildEditorConfig.editorconfig
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.AssemblyInfoInputs.cache
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.AssemblyInfo.cs
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.csproj.CoreCompileInputs.cache
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.dll
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\refint\GestióndeLibros.dll
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.pdb
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.genruntimeconfig.cache
+F:\vviquez\Desktop\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\ref\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.AssemblyInfoInputs.cache
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.AssemblyInfo.cs
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.csproj.CoreCompileInputs.cache
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\refint\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.pdb
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.exe
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.deps.json
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.runtimeconfig.json
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.pdb
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.genruntimeconfig.cache
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2 Primera Parte I\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\ref\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.exe
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.deps.json
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.runtimeconfig.json
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.pdb
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.AssemblyInfoInputs.cache
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.AssemblyInfo.cs
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.csproj.CoreCompileInputs.cache
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\refint\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.pdb
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.genruntimeconfig.cache
+C:\Users\Vanessa\Desktop\VER\Examen 1 Progra 2  Primera Parte\GestióndeLibros\GestióndeLibros\obj\Debug\net8.0\ref\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.exe
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.deps.json
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.runtimeconfig.json
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\bin\Debug\net8.0\GestióndeLibros.pdb
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.AssemblyInfoInputs.cache
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.AssemblyInfo.cs
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.csproj.CoreCompileInputs.cache
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\obj\Debug\net8.0\refint\GestióndeLibros.dll
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.pdb
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\obj\Debug\net8.0\GestióndeLibros.genruntimeconfig.cache
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\GestióndeLibros\obj\Debug\net8.0\ref\GestióndeLibros.dll

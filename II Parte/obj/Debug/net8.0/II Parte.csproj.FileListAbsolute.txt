@@ -1,0 +1,14 @@
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\bin\Debug\net8.0\II Parte.exe
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\bin\Debug\net8.0\II Parte.deps.json
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\bin\Debug\net8.0\II Parte.runtimeconfig.json
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\bin\Debug\net8.0\II Parte.dll
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\bin\Debug\net8.0\II Parte.pdb
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\obj\Debug\net8.0\II Parte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\obj\Debug\net8.0\II Parte.AssemblyInfoInputs.cache
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\obj\Debug\net8.0\II Parte.AssemblyInfo.cs
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\obj\Debug\net8.0\II Parte.csproj.CoreCompileInputs.cache
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\obj\Debug\net8.0\II Parte.dll
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\obj\Debug\net8.0\refint\II Parte.dll
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\obj\Debug\net8.0\II Parte.pdb
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\obj\Debug\net8.0\II Parte.genruntimeconfig.cache
+C:\Users\Vanessa\Desktop\Examen 1 Progra 2 2025\Examen I\II Parte\obj\Debug\net8.0\ref\II Parte.dll
